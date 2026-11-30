@@ -197,10 +197,10 @@ export default function PostEditor({ mode, postId, initial = empty }: PostEditor
             ← Dashboard
           </button>
           <div style={{ display: "flex", gap: "0.625rem" }}>
-            <button onClick={() => handleSave(false)} disabled={saving} style={{ fontSize: "0.8125rem", color: "#BB764E", background: "#fff", border: "1px solid #D9CFC0", borderRadius: "0.5rem", padding: "0.5rem 1rem", cursor: "pointer", opacity: saving ? 0.6 : 1 }}>
+            <button onClick={() => handleSave(false)} disabled={saving} style={{ fontSize: "0.8125rem", color: "#1E3A5F", background: "#fff", border: "1px solid #D9CFC0", borderRadius: "0.5rem", padding: "0.5rem 1rem", cursor: "pointer", opacity: saving ? 0.6 : 1 }}>
               Save draft
             </button>
-            <button onClick={() => handleSave(true)} disabled={saving} style={{ fontSize: "0.8125rem", color: "#FFF8F4", background: "#BB764E", border: "none", borderRadius: "0.5rem", padding: "0.5rem 1rem", fontWeight: 500, cursor: "pointer", opacity: saving ? 0.6 : 1 }}>
+            <button onClick={() => handleSave(true)} disabled={saving} style={{ fontSize: "0.8125rem", color: "#FFF8F4", background: "#1E3A5F", border: "none", borderRadius: "0.5rem", padding: "0.5rem 1rem", fontWeight: 500, cursor: "pointer", opacity: saving ? 0.6 : 1 }}>
               {saving ? "Publishing…" : "Publish"}
             </button>
           </div>
@@ -279,15 +279,15 @@ export default function PostEditor({ mode, postId, initial = empty }: PostEditor
               <button key={t} onClick={() => setTab(t)} style={{
                 fontSize: "0.8125rem", fontWeight: 500, padding: "0.5rem 1rem",
                 background: "none", border: "none", cursor: "pointer",
-                color: tab === t ? "#BB764E" : "#9E9080",
-                borderBottom: tab === t ? "2px solid #BB764E" : "2px solid transparent",
+                color: tab === t ? "#1E3A5F" : "#9E9080",
+                borderBottom: tab === t ? "2px solid #1E3A5F" : "2px solid transparent",
                 marginBottom: "-1px", textTransform: "capitalize",
               }}>
                 {t}
               </button>
             ))}
             <div style={{ marginLeft: "auto", display: "flex", alignItems: "center", gap: "0.5rem" }}>
-              <label style={{ fontSize: "0.75rem", color: "#BB764E", cursor: "pointer", padding: "0.375rem 0.75rem", border: "1px solid #D9CFC0", borderRadius: "0.375rem", background: "#fff" }}>
+              <label style={{ fontSize: "0.75rem", color: "#1E3A5F", cursor: "pointer", padding: "0.375rem 0.75rem", border: "1px solid #D9CFC0", borderRadius: "0.375rem", background: "#fff" }}>
                 <input ref={insertRef} type="file" accept="image/*" onChange={insertImageIntoContent} style={{ display: "none" }} />
                 {uploading ? "Uploading…" : "＋ Insert image"}
               </label>
@@ -343,10 +343,10 @@ export default function PostEditor({ mode, postId, initial = empty }: PostEditor
             </p>
           </div>
           <div style={{ display: "flex", gap: "0.625rem" }}>
-            <button onClick={() => handleSave(false)} disabled={saving} style={{ fontSize: "0.875rem", color: "#BB764E", background: "#fff", border: "1px solid #D9CFC0", borderRadius: "0.5rem", padding: "0.625rem 1.25rem", cursor: "pointer" }}>
+            <button onClick={() => handleSave(false)} disabled={saving} style={{ fontSize: "0.875rem", color: "#1E3A5F", background: "#fff", border: "1px solid #D9CFC0", borderRadius: "0.5rem", padding: "0.625rem 1.25rem", cursor: "pointer" }}>
               Save draft
             </button>
-            <button onClick={() => handleSave(true)} disabled={saving} style={{ fontSize: "0.875rem", color: "#FFF8F4", background: "#BB764E", border: "none", borderRadius: "0.5rem", padding: "0.625rem 1.25rem", fontWeight: 500, cursor: "pointer" }}>
+            <button onClick={() => handleSave(true)} disabled={saving} style={{ fontSize: "0.875rem", color: "#FFF8F4", background: "#1E3A5F", border: "none", borderRadius: "0.5rem", padding: "0.625rem 1.25rem", fontWeight: 500, cursor: "pointer" }}>
               {saving ? "…" : "Publish"}
             </button>
           </div>

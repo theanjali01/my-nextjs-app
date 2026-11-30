@@ -73,7 +73,7 @@ export default function AdminDashboard() {
         <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", marginBottom: "2.5rem" }}>
           <div style={{ display: "flex", alignItems: "center", gap: "0.875rem" }}>
             <svg width="32" height="32" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-              <rect width="100" height="100" rx="20" fill="#BB764E"/>
+              <rect width="100" height="100" rx="20" fill="#1E3A5F"/>
               <text x="50%" y="60%" textAnchor="middle" fontFamily="Arial, sans-serif" fontSize="50" fontWeight="bold" fill="#F7F4EF">a.</text>
             </svg>
             <div>
@@ -88,7 +88,7 @@ export default function AdminDashboard() {
             <Link href="/admin/messages" style={{ fontSize: "0.8125rem", color: "#9E9080", textDecoration: "none", padding: "0.5rem 0.875rem", border: "1px solid #D9CFC0", borderRadius: "0.5rem" }}>
               Messages
             </Link>
-            <Link href="/admin/posts/new" style={{ fontSize: "0.8125rem", color: "#FFF8F4", background: "#BB764E", textDecoration: "none", padding: "0.5rem 0.875rem", borderRadius: "0.5rem", fontWeight: 500 }}>
+            <Link href="/admin/posts/new" style={{ fontSize: "0.8125rem", color: "#FFF8F4", background: "#1E3A5F", textDecoration: "none", padding: "0.5rem 0.875rem", borderRadius: "0.5rem", fontWeight: 500 }}>
               + New entry
             </Link>
             <button onClick={handleLogout} style={{ fontSize: "0.8125rem", color: "#9E9080", background: "none", border: "1px solid #D9CFC0", borderRadius: "0.5rem", padding: "0.5rem 0.875rem", cursor: "pointer" }}>
@@ -125,8 +125,8 @@ export default function AdminDashboard() {
                     fontSize: "0.8125rem",
                     padding: "0.4rem 0.85rem",
                     borderRadius: "0.5rem",
-                    border: `1px solid ${active ? "#BB764E" : "#D9CFC0"}`,
-                    background: active ? "#BB764E" : "#fff",
+                    border: `1px solid ${active ? "#1E3A5F" : "#D9CFC0"}`,
+                    background: active ? "#1E3A5F" : "#fff",
                     color: active ? "#FFF8F4" : "#5C5145",
                     cursor: "pointer",
                     textTransform: "capitalize",
@@ -171,7 +171,7 @@ export default function AdminDashboard() {
               {posts.length === 0 ? (
                 <>
                   <p style={{ color: "#9E9080", fontSize: "0.9375rem", marginBottom: "1rem" }}>No entries yet.</p>
-                  <Link href="/admin/posts/new" style={{ fontSize: "0.875rem", color: "#BB764E", textDecoration: "none" }}>Write your first entry →</Link>
+                  <Link href="/admin/posts/new" style={{ fontSize: "0.875rem", color: "#1E3A5F", textDecoration: "none" }}>Write your first entry →</Link>
                 </>
               ) : (
                 <p style={{ color: "#9E9080", fontSize: "0.9375rem" }}>No entries match.</p>
@@ -220,7 +220,7 @@ export default function AdminDashboard() {
                   <Link href={`/journal/${post.slug}`} target="_blank" style={{ fontSize: "0.8125rem", color: "#9E9080", textDecoration: "none", padding: "0.375rem 0.75rem", border: "1px solid #D9CFC0", borderRadius: "0.375rem" }}>
                     View
                   </Link>
-                  <Link href={`/admin/posts/${post.id}`} style={{ fontSize: "0.8125rem", color: "#BB764E", textDecoration: "none", padding: "0.375rem 0.75rem", border: "1px solid #D9CFC0", borderRadius: "0.375rem" }}>
+                  <Link href={`/admin/posts/${post.id}`} style={{ fontSize: "0.8125rem", color: "#1E3A5F", textDecoration: "none", padding: "0.375rem 0.75rem", border: "1px solid #D9CFC0", borderRadius: "0.375rem" }}>
                     Edit
                   </Link>
                   <button onClick={() => handleDelete(post.id, post.title)} style={{ fontSize: "0.8125rem", color: "#B5453A", background: "none", border: "1px solid #EDE8E0", borderRadius: "0.375rem", padding: "0.375rem 0.75rem", cursor: "pointer" }}>

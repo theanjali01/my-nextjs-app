@@ -27,7 +27,7 @@ export default function OGImage() {
           justifyContent: "center",
           width: 72,
           height: 72,
-          background: "#BB764E",
+          background: "#1E3A5F",
           borderRadius: 16,
           marginBottom: 40,
         }}>

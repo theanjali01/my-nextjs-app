@@ -51,7 +51,7 @@ export default function MessagesPage() {
                 <div style={{ display: "flex", alignItems: "baseline", justifyContent: "space-between", marginBottom: "0.5rem", gap: "1rem" }}>
                   <div style={{ minWidth: 0 }}>
                     <span style={{ fontSize: "0.9375rem", fontWeight: 500, color: "#2C2620" }}>{m.name}</span>
-                    <a href={`mailto:${m.email}`} style={{ fontSize: "0.8125rem", color: "#BB764E", marginLeft: "0.625rem", textDecoration: "none" }}>{m.email}</a>
+                    <a href={`mailto:${m.email}`} style={{ fontSize: "0.8125rem", color: "#1E3A5F", marginLeft: "0.625rem", textDecoration: "none" }}>{m.email}</a>
                   </div>
                   <span style={{ fontSize: "0.75rem", color: "#C4BAA8", fontFamily: "var(--font-geist-mono), monospace", flexShrink: 0 }}>
                     {new Date(m.created_at).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" })}

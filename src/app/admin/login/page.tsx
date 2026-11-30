@@ -34,7 +34,7 @@ export default function AdminLogin() {
       <div style={{ width: "100%", maxWidth: "360px" }}>
         <div style={{ textAlign: "center", marginBottom: "2.5rem" }}>
           <svg width="40" height="40" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" style={{ marginBottom: "1rem" }}>
-            <rect width="100" height="100" rx="20" fill="#BB764E"/>
+            <rect width="100" height="100" rx="20" fill="#1E3A5F"/>
             <text x="50%" y="60%" textAnchor="middle" fontFamily="Arial, sans-serif" fontSize="50" fontWeight="bold" fill="#F7F4EF">a.</text>
           </svg>
           <h1 style={{ fontSize: "1.25rem", fontWeight: 600, color: "#2C2620", marginBottom: "0.25rem" }}>Welcome back</h1>
@@ -62,7 +62,7 @@ export default function AdminLogin() {
             disabled={loading}
             style={{
               width: "100%", padding: "0.875rem", border: "none", borderRadius: "0.625rem",
-              background: "#BB764E", color: "#FFF8F4", fontSize: "0.9375rem",
+              background: "#1E3A5F", color: "#FFF8F4", fontSize: "0.9375rem",
               fontWeight: 500, cursor: "pointer", opacity: loading ? 0.7 : 1,
             }}
           >

@@ -113,7 +113,7 @@ export default function ContactPage() {
               </div>
 
               {status === "error" && (
-                <p style={{ fontSize: "0.875rem", color: "var(--terracotta)" }}>
+                <p style={{ fontSize: "0.875rem", color: "var(--navy)" }}>
                   Something went wrong. Please try again.
                 </p>
               )}
