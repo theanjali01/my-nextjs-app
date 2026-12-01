@@ -12,18 +12,18 @@ const geistMono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin"]
 const lora = Lora({ variable: "--font-lora", subsets: ["latin"], style: ["normal", "italic"] });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://www.anjalishrestha.com.np"),
-  title: "Anjali Shrestha",
+  metadataBase: new URL("https://journal.anjalishrestha.com.np"),
+  title: "Journal — Anjali Shrestha",
   description: "A journal of travel, presence, and small discoveries from Nepal.",
   icons: { icon: "/favicon.svg", shortcut: "/favicon.svg" },
-  authors: [{ name: "Anjali Shrestha", url: "https://www.anjalishrestha.com.np" }],
+  authors: [{ name: "Anjali Shrestha", url: "https://anjalishrestha.com.np" }],
   creator: "Anjali Shrestha",
   publisher: "Anjali Shrestha",
   openGraph: {
-    title: "Anjali Shrestha",
+    title: "Journal — Anjali Shrestha",
     description: "A journal of travel, presence, and small discoveries.",
-    url: "https://www.anjalishrestha.com.np",
-    siteName: "Anjali Shrestha",
+    url: "https://journal.anjalishrestha.com.np",
+    siteName: "Anjali's Journal",
     type: "website",
   },
   robots: { index: true, follow: true },
